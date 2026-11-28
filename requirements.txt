@@ -1,0 +1,2 @@
+# The current simulation and dashboard use only the Python standard library.
+# Add model/runtime dependencies only after selecting the dataset, model, and edge hardware.
